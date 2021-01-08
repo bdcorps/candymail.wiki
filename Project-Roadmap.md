@@ -1,6 +1,6 @@
 Currently published package version: 1.0.7
 
-# 1.0.8
+# 1.0.8 (Next Release)
 To get the package into a usable state fast. 
 
 Required (in order of priority):
