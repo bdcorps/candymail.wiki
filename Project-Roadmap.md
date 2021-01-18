@@ -10,4 +10,4 @@ Required (in order of priority):
 - [x] [#4](../issues/4) - Add HTML templates
 
 Stretch Goals (no particular order):
-- [ ] [#3](../issues/3) - Add typescript
+- [x] [#3](../issues/3) - Add typescript
