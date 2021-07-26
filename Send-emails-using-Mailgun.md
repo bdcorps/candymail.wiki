@@ -7,11 +7,10 @@ Candymail supports all SMTP email services. Mailgun is a good one to use.
 #### Add to Candymail config
 Initialize Candymail config with Mailgun STMP. 
 
-
 ```
 candymail.init(automation.workflows, {
   mail: {
-    host: 'smtp.gmail.com',
+    host: 'smtp.mailgun.org',
     port: 465,
     secure: true,
     auth: {
